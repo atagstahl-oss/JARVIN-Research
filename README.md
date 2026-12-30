@@ -1,5 +1,9 @@
 # JARVIN Research Preview v0.0.2
 
+**A research preview with a recorded demo—not an interactive software release.**
+
+This repository presents selected internally reported results. It does not include runnable JARVIN software or the data needed to reproduce the experiments.
+
 **Can JARVIN reuse a rule it learned earlier to solve a later problem?**
 
 [![JARVIN demo showing a graph of stored relationships](demo/JARVIN-Thumbnail.png)](demo/JARVIN-Demo.mp4)
